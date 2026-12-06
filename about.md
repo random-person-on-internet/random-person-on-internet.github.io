@@ -3,7 +3,6 @@ layout: default
 title: About
 permalink: /about/
 eyebrow: A little context
-
 description: My background, education, technical skills, and selected achievements.
 ---
 
@@ -17,7 +16,6 @@ description: My background, education, technical skills, and selected achievemen
   <h2>Education</h2>
   <h3>B.Tech in Computer Science and Engineering</h3>
   <p><strong>Silver Oak University</strong> · Ahmedabad, India<br><span class="muted">Expected 2027 · Current CGPA: 9.59/10</span></p>
-  <p class="muted">GATE Computer Science 2026 qualified.</p>
 </div>
 
 <div class="content-panel">
