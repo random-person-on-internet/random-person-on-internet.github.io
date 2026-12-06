@@ -21,14 +21,4 @@ description: Get in touch about software engineering, research, collaborations, 
       </a>
     </div>
   </div>
-  <aside class="contact-aside">
-    <h3>I'm especially interested in</h3>
-    <ul class="contact-topic-list">
-      <li>Backend and platform engineering</li>
-      <li>Applied machine learning and NLP</li>
-      <li>Research and technical collaborations</li>
-      <li>Systems, infrastructure, and developer tools</li>
-    </ul>
-    <p class="muted">Based in Ahmedabad, India.</p>
-  </aside>
 </section>
