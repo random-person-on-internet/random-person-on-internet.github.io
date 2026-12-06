@@ -3,7 +3,6 @@ layout: default
 title: Projects
 permalink: /projects/
 eyebrow: Selected work
-
 description: A curated selection of research, engineering, and personal projects. For more experiments, visit my GitHub profile.
 ---
 
@@ -11,18 +10,19 @@ description: A curated selection of research, engineering, and personal projects
   <article class="card">
     <p class="card-meta">Research project · NLP · IIT Ropar</p>
     <h3>Speech Completion Prediction</h3>
-    <p>An NLP project exploring conversational transcript analysis, topic segmentation, and prediction of conversation progress. The work used sentence embeddings, HDBSCAN, and LSTM-based modelling, alongside experiments with topic-modelling and keyword-extraction approaches.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">HDBSCAN</span><span class="tag">LSTM</span><span class="tag">Sentence Embeddings</span></div>
-    <a class="card-link" href="https://github.com/random-person-on-internet/Speech-Completition-Prediction" target="_blank" rel="noopener noreferrer">Research repository ↗</a><br>
-    <a class="card-link" href="https://github.com/random-person-on-internet/completion-meter" target="_blank" rel="noopener noreferrer">Transcript application ↗</a>
+    <p>An end-to-end NLP and web application project exploring conversational transcript analysis, topic segmentation, topic-title generation, and prediction of conversation progress. The repository includes the React/TypeScript frontend, Express API, Python pipeline, model experiments, and supporting research code.</p>
+    <div class="tag-list"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">HDBSCAN</span><span class="tag">LSTM</span><span class="tag">Sentence Embeddings</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
+    <a class="card-link" href="https://github.com/random-person-on-internet/Speech-Completition-Prediction" target="_blank" rel="noopener noreferrer">Explore the complete project repository ↗</a>
+    <p class="muted">The internship report is available on the <a href="{{ '/experience/' | relative_url }}">Experience page</a>.</p>
   </article>
 
   <article class="card">
     <p class="card-meta">Industry project · Backend engineering</p>
     <h3>Specification-Driven Enterprise Code Generation</h3>
-    <p>Built a deterministic code-generation platform that translates structured domain specifications and Java annotations into backend application components. The platform was used across multiple modules of an enterprise CMMS application.</p>
+    <p>Developed a deterministic platform that translates structured JSON/YAML domain specifications and Java annotations into backend CRUD components. It was applied across multiple modules of an enterprise CMMS application and substantially reduced repetitive implementation work.</p>
     <div class="tag-list"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JSON / YAML</span><span class="tag">JavaParser</span><span class="tag">Jackson</span></div>
-    <p class="muted">Developed at Raapyd. Source code and internal implementation details are not publicly available.</p>
+    <p class="muted">The generator and enterprise application are not public. The separate public repository contains the React-based specification editor used to author the input files.</p>
+    <a class="card-link" href="https://github.com/random-person-on-internet/ai-spec-UI" target="_blank" rel="noopener noreferrer">View specification editor UI ↗</a>
   </article>
 
   <article class="card">
@@ -43,14 +43,6 @@ description: A curated selection of research, engineering, and personal projects
 </div>
 
 <div class="section">
-  <div class="section-heading"><h2>Related research experiment</h2></div>
-  <article class="card">
-    <p class="card-meta">Exploratory ML · Speech analytics</p>
-    <h3>Completion Meter using Collector Curves and Clustering</h3>
-    <p>Explored whether the progression of a speech could be estimated by tracking newly introduced concepts over time. The pipeline included spaCy entity and noun-phrase extraction, collector-curve generation, sentence-transformer embeddings, KMeans clustering, and Random Forest regression.</p>
-    <p class="muted">The initial regression approach had limited predictive performance (reported R² around 0.11). The experiment helped identify the limitations of synthetic progress labels and motivated more topic-aware approaches.</p>
-    <div class="tag-list"><span class="tag">Python</span><span class="tag">spaCy</span><span class="tag">Sentence Transformers</span><span class="tag">KMeans</span><span class="tag">scikit-learn</span></div>
-    <a class="card-link" href="https://github.com/random-person-on-internet/completion-meter" target="_blank" rel="noopener noreferrer">View repository ↗</a>
-  </article>
-  <p class="muted">Other small practice and coursework repositories are intentionally not featured here. <a href="https://github.com/random-person-on-internet" target="_blank" rel="noopener noreferrer">Browse all public repositories ↗</a></p>
+  <div class="section-heading"><h2>More experiments</h2></div>
+  <p class="muted">I keep smaller learning exercises and prototypes in separate repositories rather than presenting every experiment as a finished portfolio project. <a href="https://github.com/random-person-on-internet" target="_blank" rel="noopener noreferrer">Browse all public repositories ↗</a></p>
 </div>
