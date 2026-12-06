@@ -63,9 +63,23 @@ description: Research experience, the methods I explored, and the questions that
   <p>A technical manuscript based on a specification-driven backend code-generation platform developed during my industry experience. The work documents how structured JSON/YAML specifications and Java annotations can be used to generate consistent enterprise CRUD components. The current platform follows a deterministic, rule-based generation workflow.</p>
   <p class="muted">Working title. The manuscript is being prepared and has not been submitted or published.</p>
   <div class="project-actions">
-    <a class="card-link" href="{{ '/experience/#specification-driven-code-generation' | relative_url }}">See the project overview →</a>
-    <a class="card-link" href="https://github.com/random-person-on-internet/ai-spec-UI" target="_blank" rel="noopener noreferrer">View the public specification editor UI ↗</a>
-  </div>
+    <a class="button button-primary"
+      href="{{ '/assets/files/AI_Assisted_Specification_Driven_Code_Generation_Paper_Draft.pdf' | relative_url }}"
+      target="_blank" rel="noopener noreferrer">
+      View manuscript draft (PDF) ↗
+    </a>
+
+    <a class="button"
+      href="{{ '/experience/#specification-driven-code-generation' | relative_url }}">
+      See project overview →
+    </a>
+
+    <a class="button"
+      href="https://github.com/random-person-on-internet/ai-spec-UI"
+      target="_blank" rel="noopener noreferrer">
+      Specification editor UI ↗
+    </a>
+</div>
 </section>
 
 <section class="research-interests-section">
