@@ -375,3 +375,35 @@ strong { font-weight: 700; }
     margin: 6px 0 0;
   }
 }
+
+
+/* Research page hierarchy */
+.research-lead > .research-section {
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.research-lead > .research-section .section-heading {
+  margin-bottom: 10px;
+}
+.research-interests-section {
+  margin-top: 36px;
+  padding-top: 27px;
+  border-top: 1px solid var(--line);
+}
+.research-interests-section .section-heading {
+  margin-bottom: 10px;
+}
+.research-interests-section .section-heading h2 {
+  font-size: 24px;
+}
+
+/* Contact page: focused single-column layout */
+.contact-layout {
+  display: block;
+}
+.contact-primary {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+}
