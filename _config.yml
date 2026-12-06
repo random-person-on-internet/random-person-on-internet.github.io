@@ -1,3 +1,32 @@
+title: "Ved Lakkad"
+description: "Computer Science and Engineering undergraduate interested in backend engineering, applied machine learning, and NLP research."
+url: "https://random-person-on-internet.github.io"
+baseurl: ""
+lang: "en"
 theme: jekyll-theme-minimal
-title: Ved's homepage
-description: Bookmark this to keep an eye on my projects~
+markdown: kramdown
+permalink: pretty
+
+navigation:
+  - title: "About"
+    url: "/about/"
+  - title: "Experience"
+    url: "/experience/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Research"
+    url: "/research/"
+  - title: "Contact"
+    url: "/contact/"
+
+social:
+  github: "https://github.com/random-person-on-internet"
+  linkedin: "https://www.linkedin.com/in/ved-lakkad/"
+  email: "vedlakkad05@gmail.com"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
