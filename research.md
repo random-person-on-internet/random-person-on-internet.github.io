@@ -87,5 +87,5 @@ description: Research experience, the methods I explored, and the questions that
   <h2>AI-Assisted Specification-Driven Enterprise Code Generation Platform</h2>
   <p>A technical manuscript based on a specification-driven backend code-generation platform developed during my industry experience. The work documents how structured JSON/YAML specifications and Java annotations can be used to generate consistent enterprise CRUD components. The current platform follows a deterministic, rule-based generation workflow.</p>
   <p class="muted">Working title. The manuscript is being prepared and has not been submitted or published.</p>
-  <a class="card-link" href="{{ '/experience/#specification-driven-code-generation' | relative_url }}">See the project overview and specification editor UI →</a>
+  <a class="card-link" href="{{ '/experience/#specification-driven-code-generation' | relative_url }}">See the project overview →</a><br><a class="card-link" href="https://github.com/random-person-on-internet/ai-spec-UI" target="_blank" rel="noopener noreferrer">View the public specification editor UI ↗</a>
 </section>
